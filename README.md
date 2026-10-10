@@ -1,6 +1,6 @@
 <h1 align="center">Lucas de Sousa Barbosa</h1>
 
-## 🚀 Sobre mim
+### 🚀 Sobre mim
 Analista Fiscal com 5+ anos de experiência em apuração de impostos, conciliação tributária e obrigações acessórias, atualmente em transição de carreira para **Desenvolvedor Full Stack**.
 Estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas** e estudando **JavaScript**, **C**, e **Node.js**, aplicando na prática tudo que aprendo através de projetos pessoais.
 
