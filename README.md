@@ -19,7 +19,7 @@ Estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas** e estuda
 ### Banco de Dados
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Ferramentas de Desenvolvimento
+### Tecnologias & Ferramentas
 ![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
